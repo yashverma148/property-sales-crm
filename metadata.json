@@ -1,0 +1,6 @@
+{
+  "name": "Luxe Realty CRM",
+  "description": "Comprehensive luxury real estate CRM with pipeline management, lead intelligence, site visit tracking, deals forecasting, agent performance analytics, and property matching.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
